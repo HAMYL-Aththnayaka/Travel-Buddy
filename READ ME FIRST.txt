@@ -1,0 +1,27 @@
+Before Running the Exe file, Create these database & tables as follows in the XAMPP Server;
+
+RUN APACHE & MYSQL SERVERS...
+Install the packeges if asked(Nudjet)...
+
+CREATE DATABASE travel_buddy;
+USE travel_buddy;
+
+CREATE TABLE registration (
+    fullName VARCHAR(100) NOT NULL,
+    address VARCHAR(200) NOT NULL,
+    nic BIGINT(12) NOT NULL PRIMARY KEY,
+    email VARCHAR(100) NOT NULL,
+    password VARCHAR(100) NOT NULL,
+    confirmPassword VARCHAR(100) NOT NULL,
+    idImage VARCHAR(200) NOT NULL
+);
+
+CREATE TABLE groups (
+    id INT(100) NOT NULL AUTO_INCREMENT PRIMARY KEY,
+    name VARCHAR(255) NOT NULL,
+    creation_date DATE NOT NULL,
+    country VARCHAR(255) NOT NULL
+);
+
+Good Luck!
+
